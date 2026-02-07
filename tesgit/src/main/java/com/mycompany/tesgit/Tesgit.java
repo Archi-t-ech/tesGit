@@ -11,6 +11,6 @@ package com.mycompany.tesgit;
 public class Tesgit {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("Okay World!");
     }
 }
